@@ -133,7 +133,7 @@ flowchart TD
 
 ## 🔒 License
 
-Copyright © 2024–2026 **Tharunkumar K**. All Rights Reserved.  
+Copyright © **Tharunkumar K**. All Rights Reserved.  
 This repository is governed by a Proprietary and Strictly Restricted Software License. See [LICENSE.md](LICENSE.md) for full terms and [REPORT.pdf](REPORT.pdf) for the accompanying technical report.
 
 <!--
